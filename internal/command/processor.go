@@ -6,9 +6,9 @@ import (
 
 	"go.uber.org/zap"
 
-	agentv1 "github.com/deeperlabs-tech/flowtest-agent/internal/genproto/agent/v1"
-	"github.com/deeperlabs-tech/flowtest-agent/internal/storage"
-	"github.com/deeperlabs-tech/flowtest-agent/internal/telemetry"
+	agentv1 "github.com/Equinox07/flowtest-agent/internal/genproto/agent/v1"
+	"github.com/Equinox07/flowtest-agent/internal/storage"
+	"github.com/Equinox07/flowtest-agent/internal/telemetry"
 )
 
 // Handler processes a specific type of cloud command.

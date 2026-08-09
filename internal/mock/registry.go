@@ -9,7 +9,7 @@ import (
 	"go.etcd.io/bbolt"
 	"go.uber.org/zap"
 
-	"github.com/deeperlabs-tech/flowtest-agent/internal/storage"
+	"github.com/Equinox07/flowtest-agent/internal/storage"
 )
 
 // Definition represents a mock behavior to simulate.

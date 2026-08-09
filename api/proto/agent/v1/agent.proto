@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package flowtest.agent.v1;
 
-option go_package = "github.com/deeperlabs-tech/flowtest-agent/internal/genproto/agent/v1;agentv1";
+option go_package = "github.com/Equinox07/flowtest-agent/internal/genproto/agent/v1;agentv1";
 
 import "google/protobuf/timestamp.proto";
 

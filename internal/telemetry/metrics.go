@@ -66,7 +66,7 @@ func InitMetrics(agentName string) error {
 	)
 	otel.SetMeterProvider(provider)
 
-	meter = provider.Meter("github.com/deeperlabs-tech/flowtest-agent")
+	meter = provider.Meter("github.com/Equinox07/flowtest-agent")
 
 	AgentConnected, _ = meter.Int64Counter("agent_connected")
 	AgentReconnectTotal, _ = meter.Int64Counter("agent_reconnect_total")

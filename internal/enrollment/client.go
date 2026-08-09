@@ -12,7 +12,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/deeperlabs-tech/flowtest-agent/internal/apperrors"
+	"github.com/Equinox07/flowtest-agent/internal/apperrors"
 )
 
 // Request describes an enrollment attempt.

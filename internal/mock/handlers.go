@@ -7,7 +7,7 @@ import (
 
 	"go.uber.org/zap"
 
-	agentv1 "github.com/deeperlabs-tech/flowtest-agent/internal/genproto/agent/v1"
+	agentv1 "github.com/Equinox07/flowtest-agent/internal/genproto/agent/v1"
 )
 
 // DeployHandler processes DEPLOY_MOCKS commands.

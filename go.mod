@@ -1,4 +1,4 @@
-module github.com/deeperlabs-tech/flowtest-agent
+module github.com/Equinox07/flowtest-agent
 
 go 1.26.5
 

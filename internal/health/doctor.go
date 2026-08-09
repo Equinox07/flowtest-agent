@@ -1,7 +1,7 @@
 package health
 
 import (
-	"github.com/deeperlabs-tech/flowtest-agent/internal/config"
+	"github.com/Equinox07/flowtest-agent/internal/config"
 )
 
 // DoctorReport aggregates the results of every diagnostic check.

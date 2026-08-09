@@ -12,8 +12,8 @@ import (
 	"google.golang.org/grpc/credentials"
 	"google.golang.org/grpc/credentials/insecure"
 
-	"github.com/deeperlabs-tech/flowtest-agent/internal/config"
-	"github.com/deeperlabs-tech/flowtest-agent/internal/enrollment"
+	"github.com/Equinox07/flowtest-agent/internal/config"
+	"github.com/Equinox07/flowtest-agent/internal/enrollment"
 )
 
 // Client manages the long-lived bidirectional gRPC connection to the

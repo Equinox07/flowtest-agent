@@ -8,7 +8,7 @@ import (
 	"go.uber.org/zap"
 	"google.golang.org/protobuf/proto"
 
-	agentv1 "github.com/deeperlabs-tech/flowtest-agent/internal/genproto/agent/v1"
+	agentv1 "github.com/Equinox07/flowtest-agent/internal/genproto/agent/v1"
 )
 
 // EnqueueResult stores a TestRunResult to be uploaded later.

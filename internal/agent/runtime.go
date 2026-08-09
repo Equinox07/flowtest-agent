@@ -12,13 +12,13 @@ import (
 	"go.uber.org/zap"
 	"golang.org/x/sync/errgroup"
 
-	"github.com/deeperlabs-tech/flowtest-agent/internal/command"
-	"github.com/deeperlabs-tech/flowtest-agent/internal/config"
-	"github.com/deeperlabs-tech/flowtest-agent/internal/connection"
-	"github.com/deeperlabs-tech/flowtest-agent/internal/enrollment"
-	"github.com/deeperlabs-tech/flowtest-agent/internal/health"
-	"github.com/deeperlabs-tech/flowtest-agent/internal/mock"
-	"github.com/deeperlabs-tech/flowtest-agent/internal/storage"
+	"github.com/Equinox07/flowtest-agent/internal/command"
+	"github.com/Equinox07/flowtest-agent/internal/config"
+	"github.com/Equinox07/flowtest-agent/internal/connection"
+	"github.com/Equinox07/flowtest-agent/internal/enrollment"
+	"github.com/Equinox07/flowtest-agent/internal/health"
+	"github.com/Equinox07/flowtest-agent/internal/mock"
+	"github.com/Equinox07/flowtest-agent/internal/storage"
 )
 
 // Version is the agent build version, set via -ldflags at build time.

@@ -8,7 +8,7 @@ import (
 
 	"go.uber.org/zap"
 
-	"github.com/deeperlabs-tech/flowtest-agent/internal/security"
+	"github.com/Equinox07/flowtest-agent/internal/security"
 )
 
 // Server handles inbound HTTP traffic and decides whether to route it to the 

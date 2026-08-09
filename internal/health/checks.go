@@ -7,7 +7,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/deeperlabs-tech/flowtest-agent/internal/config"
+	"github.com/Equinox07/flowtest-agent/internal/config"
 )
 
 // CheckResult is the outcome of a single diagnostic check.

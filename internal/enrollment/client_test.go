@@ -8,7 +8,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/deeperlabs-tech/flowtest-agent/internal/apperrors"
+	"github.com/Equinox07/flowtest-agent/internal/apperrors"
 )
 
 func TestHTTPClient_Enroll_Success(t *testing.T) {

@@ -6,8 +6,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/deeperlabs-tech/flowtest-agent/internal/apperrors"
-	"github.com/deeperlabs-tech/flowtest-agent/internal/config"
+	"github.com/Equinox07/flowtest-agent/internal/apperrors"
+	"github.com/Equinox07/flowtest-agent/internal/config"
 )
 
 // Credentials are the durable local agent identity issued by FlowTest Cloud

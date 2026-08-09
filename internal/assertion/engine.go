@@ -6,9 +6,9 @@ import (
 
 	"golang.org/x/sync/errgroup"
 
-	"github.com/deeperlabs-tech/flowtest-agent/internal/config"
-	"github.com/deeperlabs-tech/flowtest-agent/internal/runner"
-	"github.com/deeperlabs-tech/flowtest-agent/internal/telemetry"
+	"github.com/Equinox07/flowtest-agent/internal/config"
+	"github.com/Equinox07/flowtest-agent/internal/runner"
+	"github.com/Equinox07/flowtest-agent/internal/telemetry"
 )
 
 // Engine evaluates assertions against test results.

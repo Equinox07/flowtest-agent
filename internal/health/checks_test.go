@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/deeperlabs-tech/flowtest-agent/internal/config"
+	"github.com/Equinox07/flowtest-agent/internal/config"
 )
 
 func testConfig(t *testing.T) *config.Config {

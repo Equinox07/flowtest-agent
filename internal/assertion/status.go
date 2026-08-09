@@ -3,7 +3,7 @@ package assertion
 import (
 	"fmt"
 
-	"github.com/deeperlabs-tech/flowtest-agent/internal/runner"
+	"github.com/Equinox07/flowtest-agent/internal/runner"
 )
 
 func evaluateStatusEquals(def Definition, result *runner.Result, res *Result) error {

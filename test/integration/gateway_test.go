@@ -9,10 +9,10 @@ import (
 	"go.uber.org/zap"
 	"google.golang.org/grpc"
 
-	"github.com/deeperlabs-tech/flowtest-agent/internal/agent"
-	"github.com/deeperlabs-tech/flowtest-agent/internal/config"
-	"github.com/deeperlabs-tech/flowtest-agent/internal/enrollment"
-	agentv1 "github.com/deeperlabs-tech/flowtest-agent/internal/genproto/agent/v1"
+	"github.com/Equinox07/flowtest-agent/internal/agent"
+	"github.com/Equinox07/flowtest-agent/internal/config"
+	"github.com/Equinox07/flowtest-agent/internal/enrollment"
+	agentv1 "github.com/Equinox07/flowtest-agent/internal/genproto/agent/v1"
 )
 
 // FakeCloud is an in-memory gRPC server simulating the FlowTest Cloud gateway.

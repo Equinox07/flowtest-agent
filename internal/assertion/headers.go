@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/deeperlabs-tech/flowtest-agent/internal/runner"
+	"github.com/Equinox07/flowtest-agent/internal/runner"
 )
 
 func evaluateHeaderExists(def Definition, result *runner.Result, res *Result) error {

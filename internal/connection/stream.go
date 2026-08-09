@@ -12,8 +12,8 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	agentv1 "github.com/deeperlabs-tech/flowtest-agent/internal/genproto/agent/v1"
-	"github.com/deeperlabs-tech/flowtest-agent/internal/telemetry"
+	agentv1 "github.com/Equinox07/flowtest-agent/internal/genproto/agent/v1"
+	"github.com/Equinox07/flowtest-agent/internal/telemetry"
 )
 
 // CommandProcessor is responsible for handling inbound cloud commands.

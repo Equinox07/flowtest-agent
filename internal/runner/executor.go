@@ -9,7 +9,7 @@ import (
 	"net/http/httptrace"
 	"time"
 
-	"github.com/deeperlabs-tech/flowtest-agent/internal/security"
+	"github.com/Equinox07/flowtest-agent/internal/security"
 )
 
 // Executor runs HTTP tests against targets.

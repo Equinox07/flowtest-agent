@@ -9,10 +9,10 @@ import (
 
 	"go.uber.org/zap"
 
-	"github.com/deeperlabs-tech/flowtest-agent/internal/config"
-	"github.com/deeperlabs-tech/flowtest-agent/internal/proxy"
-	"github.com/deeperlabs-tech/flowtest-agent/internal/security"
-	"github.com/deeperlabs-tech/flowtest-agent/internal/telemetry"
+	"github.com/Equinox07/flowtest-agent/internal/config"
+	"github.com/Equinox07/flowtest-agent/internal/proxy"
+	"github.com/Equinox07/flowtest-agent/internal/security"
+	"github.com/Equinox07/flowtest-agent/internal/telemetry"
 )
 
 // Runtime is the local HTTP server that serves mock responses.

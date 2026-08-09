@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/deeperlabs-tech/flowtest-agent/internal/apperrors"
+	"github.com/Equinox07/flowtest-agent/internal/apperrors"
 )
 
 func sampleCredentials() Credentials {

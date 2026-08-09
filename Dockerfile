@@ -21,7 +21,7 @@ ARG TARGETARCH=amd64
 ARG VERSION=dev
 
 RUN CGO_ENABLED=0 GOOS=${TARGETOS} GOARCH=${TARGETARCH} \
-    go build -ldflags="-w -s -X 'github.com/deeperlabs-tech/flowtest-agent/internal/agent.Version=${VERSION}'" \
+    go build -ldflags="-w -s -X 'github.com/Equinox07/flowtest-agent/internal/agent.Version=${VERSION}'" \
     -o /out/flowtest-agent ./cmd/flowtest-agent
 
 # Stage 2: Create the minimal runtime image
