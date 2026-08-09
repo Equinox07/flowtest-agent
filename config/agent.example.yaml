@@ -1,0 +1,29 @@
+agent:
+  name: local-agent
+
+cloud:
+  endpoint: api.flowtest.dev:443
+
+mockRuntime:
+  enabled: true
+  host: 127.0.0.1
+  port: 9080
+
+health:
+  host: 127.0.0.1
+  port: 9081
+
+connection:
+  heartbeatInterval: 15s
+  reconnectMaxDelay: 60s
+
+runner:
+  maxConcurrentRuns: 4
+  defaultTimeout: 30s
+
+storage:
+  path: ~/.flowtest/data
+  maxDiskUsageMb: 500
+
+logging:
+  level: info

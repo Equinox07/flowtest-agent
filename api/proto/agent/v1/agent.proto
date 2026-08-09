@@ -1,0 +1,88 @@
+syntax = "proto3";
+
+package flowtest.agent.v1;
+
+option go_package = "github.com/deeperlabs-tech/flowtest-agent/internal/genproto/agent/v1;agentv1";
+
+import "google/protobuf/timestamp.proto";
+
+// AgentGatewayService is the bidirectional streaming contract between a
+// FlowTest Local Agent and the Go Ingestion Gateway. The agent always
+// initiates the connection; the cloud never dials the agent.
+service AgentGatewayService {
+  // Connect opens a single long-lived bidirectional stream carrying agent
+  // heartbeats/results in one direction and cloud commands in the other.
+  rpc Connect(stream AgentMessage) returns (stream CloudMessage);
+}
+
+// AgentMessage is any message the agent may send up the stream.
+message AgentMessage {
+  string agent_id = 1;
+
+  oneof payload {
+    Heartbeat heartbeat = 2;
+    CommandAck command_ack = 3;
+    TestRunUpdate test_run_update = 4;
+    TestRunResult test_run_result = 5;
+  }
+}
+
+// CloudMessage is any message the gateway may send down the stream.
+message CloudMessage {
+  oneof payload {
+    Command command = 1;
+    HeartbeatAck heartbeat_ack = 2;
+  }
+}
+
+// Heartbeat reports current agent health (Milestone 4).
+message Heartbeat {
+  int64 uptime_seconds = 1;
+  int32 active_mocks = 2;
+  int32 active_test_runs = 3;
+  int32 queued_results = 4;
+  string version = 5;
+  google.protobuf.Timestamp sent_at = 6;
+}
+
+// HeartbeatAck acknowledges receipt of a Heartbeat.
+message HeartbeatAck {
+  google.protobuf.Timestamp received_at = 1;
+}
+
+// Command is a cloud-issued instruction for the agent to execute
+// (Milestone 5). CommandType/payload semantics are defined by the command
+// processor.
+message Command {
+  string command_id = 1;
+  string type = 2;
+  google.protobuf.Timestamp issued_at = 3;
+  google.protobuf.Timestamp expires_at = 4;
+  bytes payload = 5;
+  string signature = 6;
+  string target_agent_id = 7;
+}
+
+// CommandAck reports the outcome of processing a Command.
+message CommandAck {
+  string command_id = 1;
+  bool accepted = 2;
+  string reason = 3;
+}
+
+// TestRunUpdate reports incremental progress of a running test
+// (Milestone 17).
+message TestRunUpdate {
+  string test_run_id = 1;
+  string status = 2;
+  google.protobuf.Timestamp emitted_at = 3;
+}
+
+// TestRunResult reports the final outcome of a test run (Milestone 17).
+message TestRunResult {
+  string test_run_id = 1;
+  string test_definition_id = 2;
+  string status = 3;
+  int64 duration_ms = 4;
+  bytes result = 5;
+}
